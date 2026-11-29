@@ -311,10 +311,10 @@
     }
    ],
    "counts": {
-    "raw": 10891,
-    "conditions": 10891,
+    "raw": 10892,
+    "conditions": 10892,
     "used": 2055,
-    "region": 8578,
+    "region": 8579,
     "age": 258
    },
    "fields": [
@@ -999,7 +999,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "61",
+     "inqCnt": "89",
      "rgtrInstCd": "6130000",
      "rgtrInstCdNm": "전남광주통합특별시",
      "rgtrUpInstCd": "6130000",
@@ -1084,7 +1084,7 @@
    }
   }
  },
- "updated_at": "2026-11-28T12:03+09:00",
+ "updated_at": "2026-11-29T10:49+09:00",
  "status": {
   "보조금24": "ok",
   "온통청년": "ok"

@@ -311,10 +311,10 @@
     }
    ],
    "counts": {
-    "raw": 10895,
-    "conditions": 10895,
-    "used": 2055,
-    "region": 8582,
+    "raw": 10894,
+    "conditions": 10894,
+    "used": 2056,
+    "region": 8580,
     "age": 258
    },
    "fields": [
@@ -999,7 +999,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "135",
+     "inqCnt": "205",
      "rgtrInstCd": "6130000",
      "rgtrInstCdNm": "전남광주통합특별시",
      "rgtrUpInstCd": "6130000",
@@ -1061,7 +1061,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "3",
+     "inqCnt": "4",
      "rgtrInstCd": "6130000",
      "rgtrInstCdNm": "전남광주통합특별시",
      "rgtrUpInstCd": "6130000",
@@ -1084,14 +1084,14 @@
    }
   }
  },
- "updated_at": "2026-11-30T11:23+09:00",
+ "updated_at": "2026-12-01T18:42+09:00",
  "status": {
   "보조금24": "ok",
   "온통청년": "ok"
  },
  "schedule": {
   "always": 1228,
-  "deadline": 491,
+  "deadline": 493,
   "yearly_window": 137
  }
 }

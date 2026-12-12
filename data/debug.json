@@ -311,10 +311,10 @@
     }
    ],
    "counts": {
-    "raw": 10872,
-    "conditions": 10872,
+    "raw": 10873,
+    "conditions": 10873,
     "used": 2055,
-    "region": 8559,
+    "region": 8560,
     "age": 258
    },
    "fields": [
@@ -999,7 +999,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "상시근로자 5명 이상인 관내 제조, 관광, 6차산업 분야 기업",
      "ptcpPrpTrgtCn": "체납 사업장, 전화안내·상담 등 단순 노무 직종",
-     "inqCnt": "10",
+     "inqCnt": "12",
      "rgtrInstCd": "6441553",
      "rgtrInstCdNm": "청년정책과",
      "rgtrUpInstCd": "6441552",
@@ -1061,7 +1061,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "155",
+     "inqCnt": "167",
      "rgtrInstCd": "6130000",
      "rgtrInstCdNm": "전남광주통합특별시",
      "rgtrUpInstCd": "6130000",
@@ -1084,7 +1084,7 @@
    }
   }
  },
- "updated_at": "2026-12-11T19:46+09:00",
+ "updated_at": "2026-12-12T19:54+09:00",
  "status": {
   "보조금24": "ok",
   "온통청년": "ok"

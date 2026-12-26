@@ -103,8 +103,11 @@ footer a{color:var(--accent)}
     <label><input type="checkbox" id="showExpired"> 마감된 것도 보기</label>
   </div>
 
-  <div class="count" id="count"></div>
+  <div class="count" id="count" role="status"></div>
   <div id="list"></div>
+  <div class="actions" style="justify-content:center">
+    <button id="more" hidden></button>
+  </div>
 
   <footer id="footer"></footer>
 </div>
@@ -165,7 +168,21 @@ function card(it){
   </article>`;
 }
 
-function render(){
+const pageSize = 40;
+let results = [];
+let shown = 0;
+function nextPage(){
+  const batch = results.slice(shown, shown + pageSize);
+  $('#list').insertAdjacentHTML('beforeend', batch.map(card).join(''));
+  shown += batch.length;
+  const left = results.length - shown;
+  $('#count').textContent = left ? `${results.length}건 중 ${shown}건 표시` : `${shown}건`;
+  $('#more').hidden = !left;
+  $('#more').textContent = `다음 ${Math.min(left, pageSize)}건 보기 · ${left}건 남음`;
+}
+$('#more').addEventListener('click', nextPage);
+
+function render(keep = false){
   if (!DATA) return;
   document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.tab === tab));
   const q = $('#q').value.trim().toLowerCase();
@@ -192,9 +209,12 @@ function render(){
   else if (sort === 'recent') items.sort((a, b) => (b.first_seen || '').localeCompare(a.first_seen || '') || b.score - a.score);
   else items.sort((a, b) => b.recommended - a.recommended || b.score - a.score);
 
-  const shown = items.slice(0, 300);
-  $('#count').textContent = `${items.length}건${items.length > 300 ? ' (상위 300건 표시 — 검색으로 좁혀보세요)' : ''}`;
-  $('#list').innerHTML = shown.length ? shown.map(card).join('') :
+  const limit = keep === true ? shown : pageSize;
+  results = items;
+  shown = 0;
+  $('#list').replaceChildren();
+  do { nextPage(); } while (shown < limit && shown < items.length);
+  if (!shown) $('#list').innerHTML =
     `<div class="empty">${tab === 'fav' ? '관심 표시한 혜택이 없어요. 카드의 ☆를 눌러 모아두세요.' : '해당하는 혜택이 없어요.'}</div>`;
   store.set('br.tab', tab);
 }
@@ -208,7 +228,7 @@ $('#list').addEventListener('click', e => {
   const set = b.dataset.act === 'fav' ? fav : done;
   set.has(id) ? set.delete(id) : set.add(id);
   store.set('br.fav', [...fav]); store.set('br.done', [...done]);
-  render();
+  render(true);
 });
 
 fetch('data/benefits.json?t=' + Date.now()).then(r => r.json()).then(d => {
@@ -217,6 +237,8 @@ fetch('data/benefits.json?t=' + Date.now()).then(r => r.json()).then(d => {
   const when = new Date(m.updated_at);
   $('#meta').textContent = `마지막 갱신 ${when.toLocaleString('ko-KR', {month:'long', day:'numeric', hour:'2-digit', minute:'2-digit'})} · 매일 아침 자동 수집`;
   const warn = [];
+  if (Date.now() - when.getTime() > 48 * 3600000)
+    warn.push('마지막 갱신 후 이틀이 지났어요. 신청 전에 원문에서 마감일을 확인하세요.');
   if (m.sample) warn.push('지금 보이는 건 <b>동작 확인용 예시 데이터</b>예요. 인증키를 넣고 첫 수집이 돌면 실제 혜택으로 바뀝니다.');
   Object.entries(m.sources || {}).forEach(([k, v]) => { if (v !== 'ok' && v !== 'off') warn.push(`${esc(k)} 수집 문제: ${esc(v)} (이전 데이터 표시 중)`); });
   if (warn.length){ $('#banner').innerHTML = warn.join('<br>'); $('#banner').hidden = false; }

@@ -141,6 +141,7 @@ header .meta{color:#edf4ff;font-size:12px;word-break:keep-all;margin-top:10px}
     <button id="more" hidden></button>
   </div>
 
+<button type="button" class="daily-export" style="display:block;margin:24px auto;padding:12px 20px;border:1px solid currentColor;border-radius:24px;color:inherit;background:transparent;font-size:14px">기록 내보내기</button>
   <footer id="footer"></footer>
 </div>
 
@@ -283,6 +284,30 @@ fetch('data/benefits.json?t=' + Date.now()).then(r => r.json()).then(d => {
     출처: 행정안전부 공공서비스(혜택) 정보(보조금24), 온통청년 청년정책 API`;
   render();
 }).catch(() => { $('#meta').textContent = '데이터를 불러오지 못했어요. 첫 수집이 아직 안 돌았을 수 있어요.'; });
+</script>
+<script>
+// The export runs inside the installed app so it can read its own local records.
+document.addEventListener('click', async event => {
+  if (!event.target.closest('.daily-export')) return;
+  try {
+    const data = {};
+    for (const key of ["br.fav", "br.done"]) data[key] = JSON.parse(localStorage.getItem(key) || '[]');
+    if (!Object.values(data).some(list => list.length)) {
+      alert('아직 내보낼 기록이 없어요.');
+      return;
+    }
+    const file = new File([JSON.stringify({format:'daily-records-1', data})], 'records-benefits.json', {type:'application/json'});
+    if (navigator.canShare?.({files:[file]})) {
+      try { await navigator.share({files:[file]}); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    const link = document.createElement('a');
+    link.download = file.name;
+    link.href = URL.createObjectURL(file);
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+  } catch { alert('기록을 읽지 못했어요. 앱을 삭제하지 말고 저장 공간을 확인해 주세요.'); }
+});
 </script>
 </body>
 </html>

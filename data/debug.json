@@ -311,10 +311,10 @@
     }
    ],
    "counts": {
-    "raw": 10852,
-    "conditions": 10852,
+    "raw": 10860,
+    "conditions": 10860,
     "used": 2057,
-    "region": 8537,
+    "region": 8545,
     "age": 258
    },
    "fields": [
@@ -978,7 +978,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "1) 타 기관의 유사 사업을 통해 현금 또는 물품을 지원받는 경우, 본 사업에 신청 불가(유사 사업 : 식비, 도시락, 식재료 등 식생활 관련 지원)\n2) 군부대, 기숙사 거주 시 신청 불가",
-     "inqCnt": "12",
+     "inqCnt": "22",
      "rgtrInstCd": "B110053",
      "rgtrInstCdNm": "한국방송공사",
      "rgtrUpInstCd": "B000000",
@@ -1063,7 +1063,7 @@
    }
   }
  },
- "updated_at": "2026-12-27T09:18+09:00",
+ "updated_at": "2026-12-28T09:29+09:00",
  "status": {
   "보조금24": "ok",
   "온통청년": "ok"

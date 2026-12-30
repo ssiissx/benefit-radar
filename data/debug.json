@@ -311,10 +311,10 @@
     }
    ],
    "counts": {
-    "raw": 10855,
-    "conditions": 10855,
-    "used": 2057,
-    "region": 8540,
+    "raw": 10843,
+    "conditions": 10843,
+    "used": 2055,
+    "region": 8530,
     "age": 258
    },
    "fields": [
@@ -396,6 +396,50 @@
   },
   "온통청년": {
    "dropped_region": [
+    {
+     "title": "광주형일자리 근로자 주거비 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 노동정책관"
+    },
+    {
+     "title": "문화콘텐츠 진로·직업 원스톱 지원사업",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "전북형 신기술 콘텐츠 융복합 아카데미 조성",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "2027년 동계 청년 행정인턴 사업(구 대학생 행정인턴 사업) 모집 공고",
+     "zips": 1,
+     "zip_sample": [
+      "52140"
+     ],
+     "agency": "전북특별자치도 익산시"
+    },
     {
      "title": "학예사 인턴 운영",
      "zips": 256,
@@ -694,54 +738,6 @@
       "48129"
      ],
      "agency": "교육부 국립국제교육원"
-    },
-    {
-     "title": "지역기반형 음악창작소 운영 지원",
-     "zips": 22,
-     "zip_sample": [
-      "48121",
-      "48123",
-      "48125",
-      "48127",
-      "48129"
-     ],
-     "agency": "경상남도"
-    },
-    {
-     "title": "아시아 이스프츠 대회 개최 지원",
-     "zips": 22,
-     "zip_sample": [
-      "48121",
-      "48123",
-      "48125",
-      "48127",
-      "48129"
-     ],
-     "agency": "경상남도"
-    },
-    {
-     "title": "함안군북농공단지 환경조성사업",
-     "zips": 22,
-     "zip_sample": [
-      "48121",
-      "48123",
-      "48125",
-      "48127",
-      "48129"
-     ],
-     "agency": "경상남도"
-    },
-    {
-     "title": "함안파수농공단지 청년문화센터 건립사업",
-     "zips": 22,
-     "zip_sample": [
-      "48121",
-      "48123",
-      "48125",
-      "48127",
-      "48129"
-     ],
-     "agency": "경상남도"
     }
    ],
    "dropped_age": [
@@ -852,9 +848,9 @@
     }
    ],
    "counts": {
-    "raw": 4163,
-    "used": 732,
-    "region": 3408,
+    "raw": 4226,
+    "used": 736,
+    "region": 3467,
     "age": 23
    },
    "fields": [
@@ -921,22 +917,22 @@
    ],
    "raw_examples": [
     {
-     "plcyNo": "20261228005400215100",
+     "plcyNo": "20261229005400215171",
      "bscPlanCycl": "2",
-     "bscPlanPlcyWayNo": "002",
-     "bscPlanFcsAsmtNo": "005",
-     "bscPlanAsmtNo": "019",
+     "bscPlanPlcyWayNo": "003",
+     "bscPlanFcsAsmtNo": "009",
+     "bscPlanAsmtNo": "030",
      "pvsnInstGroupCd": "0054002",
      "plcyPvsnMthdCd": "0042006",
      "plcyAprvSttsCd": "0044002",
-     "plcyNm": "반도체 특성화대학 지원사업",
-     "plcyKywdNm": "교육지원,취업지원",
-     "plcyExplnCn": "차세대 모빌리티용 '반도체융합전공' 이수체계 개발 및 운영, 공동기술개발과제 추진 등 산학협력 프로그램 활성화 등",
-     "lclsfNm": "교육･직업훈련",
-     "mclsfNm": "미래역량강화",
-     "plcySprtCn": "○ 반도체 융합전공 교육과정 개발 및 운영\n○ 취업역량 강화 프로그램 운영(인적성 검사 지원, 생성형 AI 활용 교육 제공 등)\n○ 글로벌 대학 및 기업 연계 실험, 실습 프로그램 운영\n○ 도내 반도체 기업과 산학연계 프로그램 운영(연구과제 수행 및 수요 밀착형 기술 지도 등)",
-     "sprvsnInstCd": "1342397",
-     "sprvsnInstCdNm": "교육부 인공지능인재지원국 인공지능융합인재양성과",
+     "plcyNm": "광주형일자리 근로자 주거비 지원",
+     "plcyKywdNm": "주거지원",
+     "plcyExplnCn": "정부 제1호 광주글로벌모터스(GGM)에서 일하는 근로자에게 주거비를 지원합니다.",
+     "lclsfNm": "주거",
+     "mclsfNm": "전월세 및 주거급여 지원",
+     "plcySprtCn": "- 광주글로벌모터스 근로자 중 일반직 매니저 이하, 기술직 기술수석 이하 근로자 (단, 책임매니저는 전년도 연말정산 결과 45백만원 이항일 경우 지원 가능)\n - 주거지원비 월 300천원 지원",
+     "sprvsnInstCd": "6130899",
+     "sprvsnInstCdNm": "전남광주통합특별시 노동정책관",
      "sprvsnInstPicNm": "",
      "operInstCd": "       ",
      "operInstCdNm": "",
@@ -944,15 +940,15 @@
      "sprtSclLmtYn": "N",
      "aplyPrdSeCd": "0057002",
      "bizPrdSeCd": "0056001",
-     "bizPrdBgngYmd": "20270302",
-     "bizPrdEndYmd": "20280229",
+     "bizPrdBgngYmd": "20260101",
+     "bizPrdEndYmd": "20261231",
      "bizPrdEtcCn": "",
-     "plcyAplyMthdCn": "",
+     "plcyAplyMthdCn": "근로자 신청 → GGM 신청서 취합 → 지원자격 검토 → 지원 결정 → 주거비 지급\n소속기업을 통한 신청",
      "srngMthdCn": "",
      "aplyUrlAddr": "",
-     "sbmsnDcmntCn": "",
+     "sbmsnDcmntCn": "주거비 지원신청서, 재직증명서, 개인정보 제공 동의서, 통장 사본 등",
      "etcMttrCn": "",
-     "refUrlAddr1": "https://www.juice-semi.kr/jbnu/main/",
+     "refUrlAddr1": "https://youth.jeonnam-gwangju.go.kr/",
      "refUrlAddr2": "",
      "sprtSclCnt": "0",
      "sprtArvlSeqYn": "N",
@@ -964,61 +960,61 @@
      "earnMinAmt": "0",
      "earnMaxAmt": "0",
      "earnEtcCn": "",
-     "addAplyQlfcCndCn": "",
+     "addAplyQlfcCndCn": "GGM소속 근로자 해당",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "36",
-     "rgtrInstCd": "6540000",
-     "rgtrInstCdNm": "전북특별자치도",
-     "rgtrUpInstCd": "0000000",
-     "rgtrUpInstCdNm": "전북특별자치도",
-     "rgtrHghrkInstCd": "6540000",
-     "rgtrHghrkInstCdNm": "전북특별자치도",
-     "zipCd": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740,12110,12130,12150,12170,12190,12210,12240,12270,12",
-     "plcyMajorCd": "0011005",
-     "jobCd": "0013010",
-     "schoolCd": "0049005",
+     "inqCnt": "1",
+     "rgtrInstCd": "6130000",
+     "rgtrInstCdNm": "전남광주통합특별시",
+     "rgtrUpInstCd": "6130000",
+     "rgtrUpInstCdNm": "전남광주통합특별시",
+     "rgtrHghrkInstCd": "6130000",
+     "rgtrHghrkInstCdNm": "전남광주통합특별시",
+     "zipCd": "12210,12240,12270,12300,12330",
+     "plcyMajorCd": "0011009",
+     "jobCd": "0013001",
+     "schoolCd": "0049010",
      "aplyYmd": "",
-     "frstRegDt": "2026-12-28 13:58:38",
-     "lastMdfcnDt": "2026-12-28 14:21:31",
+     "frstRegDt": "2026-12-29 22:00:08",
+     "lastMdfcnDt": "2026-12-30 10:21:08",
      "sbizCd": "0014010"
     },
     {
-     "plcyNo": "20261228005400215099",
+     "plcyNo": "20261228005400215107",
      "bscPlanCycl": "2",
      "bscPlanPlcyWayNo": "004",
      "bscPlanFcsAsmtNo": "014",
-     "bscPlanAsmtNo": "052",
+     "bscPlanAsmtNo": "051",
      "pvsnInstGroupCd": "0054002",
      "plcyPvsnMthdCd": "0042013",
      "plcyAprvSttsCd": "0044002",
-     "plcyNm": "학예사 인턴 운영",
-     "plcyKywdNm": "인턴",
-     "plcyExplnCn": "지역 시각예술분야 맞춤 지원을 통해 청년 일자리를 창출하여 전북지역의 청년 학예인력을 양성하고, 미술관 전문 학예업무 인력을 확보하는 선순환 생태계를 조성",
+     "plcyNm": "문화콘텐츠 진로·직업 원스톱 지원사업",
+     "plcyKywdNm": "교육지원",
+     "plcyExplnCn": "전북 청소년·대학생 대상 콘텐츠 진로탐색 교육을 통해 지역 콘텐츠 인재를 양성하고 청년 정착 및 콘텐츠산업 활성화에 기여",
      "lclsfNm": "금융･복지･문화",
-     "mclsfNm": "예술인지원",
-     "plcySprtCn": "ㅇ (사업 대상) 시각예술분야 취업준비생, 「학예사 자격증(정학예사 3급)」 취득을 희망하는 미술 분야 대학 졸업생 및 대학원생\n   - (학생 여부) 비학생\n   - (연령 기준) 18~39세\n   - (소득 기준) 소득 무관\n   - (취창업 여부) 취업준비생\n   - (기타 조건) 관련 분야 4년제 정규대학 학사 졸업자 및 석사 수료 이상, 준학예사 ",
-     "sprvsnInstCd": "6540287",
-     "sprvsnInstCdNm": "전북특별자치도 도립미술관",
-     "sprvsnInstPicNm": "이지원",
-     "operInstCd": "6540287",
-     "operInstCdNm": "전북특별자치도 도립미술관",
+     "mclsfNm": "문화활동 및 생활지원",
+     "plcySprtCn": "- AI 콘텐츠 제작 프로그램 활용 진로직업 탐색교육(529명)\n- (전북대) 디지털 인문학 융복합 콘텐츠 실습 프로그램 운영(3식)\n- (우석대) 공유협력대학 콘텐츠 융복합 프로젝트(1식)",
+     "sprvsnInstCd": "6540000",
+     "sprvsnInstCdNm": "전북특별자치도",
+     "sprvsnInstPicNm": "",
+     "operInstCd": "B555119",
+     "operInstCdNm": "재단법인전북특별자치도콘텐츠융합진흥원",
      "operInstPicNm": "",
      "sprtSclLmtYn": "N",
      "aplyPrdSeCd": "0057002",
      "bizPrdSeCd": "0056001",
-     "bizPrdBgngYmd": "20270101",
-     "bizPrdEndYmd": "20271231",
+     "bizPrdBgngYmd": "20260101",
+     "bizPrdEndYmd": "20261231",
      "bizPrdEtcCn": "",
-     "plcyAplyMthdCn": "전형절차 : 서류 및 면접\n\n * (평정요소) ① 학예연구원으로서의 정신자세, ② 전문지식과 그 응용능력, ③ 의사표현의 정확성과 논리성, ④ 예의·품행 및 성실성, ⑤ 협력적, 적극적 자세 및 발전가능성\n\n접수방법\n    - 제출처 : Lfaye1213@korea.kr (전자우편(e-mail)으로만 접수)\n\t※ 방문 및 우편접수는 받지 않음",
-     "srngMthdCn": "심사방법\n    - 1차 서류전형 : 응시자격 요건 충족여부 및 제출서류 적격심사\n\t※ 접수결과 응시자가 선발예정인원수와 같거나 적은 경우 재공고\n    - 2차 면접심사 : 서류전형 합격자를 대상으로 직무수행에 필요한 능력 및 적격성 검증 \n\n최종 합격자 결정 \n    - 평가표에 따른 채용분야별 최고득점자순으로 합격자로 결정\n    - 면접심사 결과 적",
-     "aplyUrlAddr": "https://www.jma.go.kr/bbs/board.php?bo_id=notice",
-     "sbmsnDcmntCn": "1. 응시원서 1부 (별지1호)  \n2. 개인정보 수집 및 이용 동의서 1부 (별지2호)\n3. 공정채용확인서 1부 (별지3호)\n4. 자기소개서 1부 (별지4호) \n5. 직무수행계획서 1부 (별지5호)\n6. 학위 증명서 사본 각 1부\n    - (학사) 졸업증명서\n    - (석사) 졸업증명서 또는 수료증명서\n7. 경력(재직)증명서, 자격증 사본 등 입증서류",
-     "etcMttrCn": "※ 가점자 추가 서류 제출\n    - (장애인) 장애인 등록증 또는 복지카드 등 입증서류 1부\n    - (전북거주자) 주민등록등본 1부\n    ⇒ 각종 서류는 반드시 주민등록번호 뒷자리 삭제 후 제출",
-     "refUrlAddr1": "https://www.jma.go.kr/bbs/board.php?bo_id=notice",
+     "plcyAplyMthdCn": "",
+     "srngMthdCn": "",
+     "aplyUrlAddr": "",
+     "sbmsnDcmntCn": "",
+     "etcMttrCn": "",
+     "refUrlAddr1": "https://www.jcon.or.kr/",
      "refUrlAddr2": "",
-     "sprtSclCnt": "6",
+     "sprtSclCnt": "0",
      "sprtArvlSeqYn": "N",
-     "sprtTrgtMinAge": "18",
+     "sprtTrgtMinAge": "15",
      "sprtTrgtMaxAge": "39",
      "sprtTrgtAgeLmtYn": "N",
      "mrgSttsCd": "0055003",
@@ -1026,22 +1022,22 @@
      "earnMinAmt": "0",
      "earnMaxAmt": "0",
      "earnEtcCn": "",
-     "addAplyQlfcCndCn": "(필수) 만 18세 이상 만 39세 이하의 청년 (공고일 기준)\n1. 고등교육법에 의해 설치된 4년제 정규대학의 관련분야 학사 졸업자 \n2. 고등교육법에 의해 설치된 4년제 정규대학의 관련분야 석사 졸업자 또는 수료자\n3. 준학예사 자격증을 취득한 자 \n※ 필수사항에 해당하면서 1,2,3 각 호에 1개 이상 해당자\n\n※ 관련 분야\n- 미술이론(미술사학과, ",
-     "ptcpPrpTrgtCn": "1. 피성년후견인\n2. 파산선고를 받고 복권되지 아니한 사람\n3. 금고 이상의 실형을 선고받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날부터 5년이 지나지 아니한 사람\n4. 금고 이상의 형의 집행유예를 선고받고 그 집행유예기간이 끝난 날부터 2년이 지나지 아니한 사람\n5. 금고 이상의 형의 선고유예를 선고받고 그 선고유",
-     "inqCnt": "35",
-     "rgtrInstCd": "6540287",
-     "rgtrInstCdNm": "전북특별자치도 도립미술관",
-     "rgtrUpInstCd": "6540000",
+     "addAplyQlfcCndCn": "",
+     "ptcpPrpTrgtCn": "",
+     "inqCnt": "18",
+     "rgtrInstCd": "6540000",
+     "rgtrInstCdNm": "전북특별자치도",
+     "rgtrUpInstCd": "0000000",
      "rgtrUpInstCdNm": "전북특별자치도",
      "rgtrHghrkInstCd": "6540000",
      "rgtrHghrkInstCdNm": "전북특별자치도",
-     "zipCd": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740,12110,12130,12150,12170,12190,12210,12240,12270,12",
-     "plcyMajorCd": "0011001,0011006",
+     "zipCd": "52111,52113,52130,52140,52180,52190,52210,52710,52720,52730,52740,52750,52770,52790,52800",
+     "plcyMajorCd": "0011009",
      "jobCd": "0013010",
-     "schoolCd": "0049007,0049008",
+     "schoolCd": "0049010",
      "aplyYmd": "",
-     "frstRegDt": "2026-12-28 13:45:31",
-     "lastMdfcnDt": "2026-12-28 14:21:10",
+     "frstRegDt": "2026-12-28 19:29:15",
+     "lastMdfcnDt": "2026-12-29 18:00:27",
      "sbizCd": "0014010"
     }
    ],
@@ -1051,13 +1047,13 @@
    }
   }
  },
- "updated_at": "2026-12-29T12:23+09:00",
+ "updated_at": "2026-12-30T10:46+09:00",
  "status": {
   "보조금24": "ok",
   "온통청년": "ok"
  },
  "schedule": {
-  "always": 1227,
+  "always": 1226,
   "deadline": 505,
   "yearly_window": 138
  }

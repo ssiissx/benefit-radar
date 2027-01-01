@@ -311,11 +311,11 @@
     }
    ],
    "counts": {
-    "raw": 10847,
-    "conditions": 10847,
-    "used": 2055,
-    "region": 8534,
-    "age": 258
+    "raw": 10857,
+    "conditions": 10857,
+    "used": 2031,
+    "region": 8544,
+    "age": 282
    },
    "fields": [
     "등록일시",
@@ -393,16 +393,784 @@
     "서비스ID",
     "서비스명"
    ]
+  },
+  "온통청년": {
+   "dropped_region": [
+    {
+     "title": "청년인권영화제",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "농생명기반 청년예술인 활동지원",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "청년월세 지원",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "국토교통부"
+    },
+    {
+     "title": "전북형 청년활력수당",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "전북청년 지역정착 지원사업",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "청년소통공간 활성화 지원",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "전북특별자치도 청년 축제",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "전북 청년마을 만들기",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "전북청년 함께 두배적금",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도 기획조정실"
+    },
+    {
+     "title": "청년공동체 활성화 지원",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "전북 청년 생생아이디어 지원사업",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "청년농업인 생생동아리 지원",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "청년창업농 영농기반 임차지원",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "청년창업농 정책자금 이차보전",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "전북특별자치도"
+    },
+    {
+     "title": "구직청년 취업지원 서비스",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 청년교육국 청년정책과"
+    },
+    {
+     "title": "주거취약계층 부동산중개보수 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시"
+    },
+    {
+     "title": "전세사기 피해자 지원(이자및월세/전세보증금이자지원)",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 주택건축국 주택정책과"
+    },
+    {
+     "title": "장애인평생교육이용권(바우처) 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 청년교육국 교육지원과"
+    },
+    {
+     "title": "AI 창업캠프 운영",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 AI모빌리티국"
+    },
+    {
+     "title": "창업기업 우수인력 인건비 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 경제국 미래창업수도과"
+    },
+    {
+     "title": "지역산업맞춤형 일자리 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 노동정책관"
+    },
+    {
+     "title": "예비청소년지도자 양성 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 가족정책국 아동청소년과"
+    },
+    {
+     "title": "창업중심대학 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 경제국 미래창업수도과"
+    },
+    {
+     "title": "은둔형외톨이지원센터 운영",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 돌봄복지국 지역복지과"
+    },
+    {
+     "title": "이스포츠 전문인력 양성지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 문화도시예술본부 문화콘텐츠과"
+    },
+    {
+     "title": "산단노동자 조식지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 노동정책관"
+    },
+    {
+     "title": "대학생 천원의아침밥 지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 농축산식품국"
+    },
+    {
+     "title": "하정웅미술관 광주청년작가초대전",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시"
+    },
+    {
+     "title": "청년자율공간확충",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 청년교육국 청년정책과"
+    },
+    {
+     "title": "광주청년센터 운영",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 청년교육국 청년정책과"
+    },
+    {
+     "title": "광주청년통합플랫폼 운영",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 청년교육국 청년정책과"
+    },
+    {
+     "title": "청년정책조정위원회",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 청년교육국 청년정책과"
+    },
+    {
+     "title": "광주형 대중교통비 지원(광주 G-패스)",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 통합교통국"
+    },
+    {
+     "title": "청년예술센터 운영",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시"
+    },
+    {
+     "title": "청년 체육인재 육성",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 체육국 체육정책과"
+    },
+    {
+     "title": "문화콘텐츠 전문인력 양성 및 취업지원",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 문화도시예술본부 문화콘텐츠과"
+    },
+    {
+     "title": "지역특화청년무역가양성사업(GTEP)",
+     "zips": 15,
+     "zip_sample": [
+      "52111",
+      "52113",
+      "52130",
+      "52140",
+      "52180"
+     ],
+     "agency": "산업통상부"
+    },
+    {
+     "title": "지역사회서비스 청년사업단 운영",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 돌봄복지국 지역복지과"
+    },
+    {
+     "title": "청년중독예방관리",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 광역행정본부 복지건강과"
+    },
+    {
+     "title": "청년정신건강지원(마인드링크)",
+     "zips": 5,
+     "zip_sample": [
+      "12210",
+      "12240",
+      "12270",
+      "12300",
+      "12330"
+     ],
+     "agency": "전남광주통합특별시 시민건강국 건강증진과"
+    }
+   ],
+   "dropped_age": [
+    {
+     "title": "청년문화예술패스 지원",
+     "age": [
+      19,
+      20
+     ]
+    },
+    {
+     "title": "청년 사회적경제 창업동아리",
+     "age": [
+      19,
+      24
+     ]
+    },
+    {
+     "title": "자립준비청년 자립지원정착금 지원",
+     "age": [
+      18,
+      24
+     ]
+    },
+    {
+     "title": "자립준비청년 코칭지원사업",
+     "age": [
+      18,
+      24
+     ]
+    },
+    {
+     "title": "경기도 장애인 누림통장",
+     "age": [
+      19,
+      23
+     ]
+    },
+    {
+     "title": "경기도 청년기본소득",
+     "age": [
+      24,
+      24
+     ]
+    },
+    {
+     "title": "직업계고 학생 현장실습 내실화",
+     "age": [
+      16,
+      18
+     ]
+    },
+    {
+     "title": "직업계고 채용연계형 직무교육과정 지원",
+     "age": [
+      16,
+      18
+     ]
+    },
+    {
+     "title": "재직자 인공지능·디지털(AI·D) 집중과정 지원",
+     "age": [
+      29,
+      100
+     ]
+    },
+    {
+     "title": "가정양육수당 지원",
+     "age": [
+      2,
+      6
+     ]
+    },
+    {
+     "title": "고교 취업연계 장려금 지원",
+     "age": [
+      17,
+      21
+     ]
+    },
+    {
+     "title": "청년문화예술패스",
+     "age": [
+      19,
+      20
+     ]
+    }
+   ],
+   "counts": {
+    "raw": 2804,
+    "used": 410,
+    "region": 2382,
+    "age": 12
+   },
+   "fields": [
+    "plcyNo",
+    "bscPlanCycl",
+    "bscPlanPlcyWayNo",
+    "bscPlanFcsAsmtNo",
+    "bscPlanAsmtNo",
+    "pvsnInstGroupCd",
+    "plcyPvsnMthdCd",
+    "plcyAprvSttsCd",
+    "plcyNm",
+    "plcyKywdNm",
+    "plcyExplnCn",
+    "lclsfNm",
+    "mclsfNm",
+    "plcySprtCn",
+    "sprvsnInstCd",
+    "sprvsnInstCdNm",
+    "sprvsnInstPicNm",
+    "operInstCd",
+    "operInstCdNm",
+    "operInstPicNm",
+    "sprtSclLmtYn",
+    "aplyPrdSeCd",
+    "bizPrdSeCd",
+    "bizPrdBgngYmd",
+    "bizPrdEndYmd",
+    "bizPrdEtcCn",
+    "plcyAplyMthdCn",
+    "srngMthdCn",
+    "aplyUrlAddr",
+    "sbmsnDcmntCn",
+    "etcMttrCn",
+    "refUrlAddr1",
+    "refUrlAddr2",
+    "sprtSclCnt",
+    "sprtArvlSeqYn",
+    "sprtTrgtMinAge",
+    "sprtTrgtMaxAge",
+    "sprtTrgtAgeLmtYn",
+    "mrgSttsCd",
+    "earnCndSeCd",
+    "earnMinAmt",
+    "earnMaxAmt",
+    "earnEtcCn",
+    "addAplyQlfcCndCn",
+    "ptcpPrpTrgtCn",
+    "inqCnt",
+    "rgtrInstCd",
+    "rgtrInstCdNm",
+    "rgtrUpInstCd",
+    "rgtrUpInstCdNm",
+    "rgtrHghrkInstCd",
+    "rgtrHghrkInstCdNm",
+    "zipCd",
+    "plcyMajorCd",
+    "jobCd",
+    "schoolCd",
+    "aplyYmd",
+    "frstRegDt",
+    "lastMdfcnDt",
+    "sbizCd"
+   ],
+   "raw_examples": [
+    {
+     "plcyNo": "20261231005400215216",
+     "bscPlanCycl": "2",
+     "bscPlanPlcyWayNo": "004",
+     "bscPlanFcsAsmtNo": "014",
+     "bscPlanAsmtNo": "053",
+     "pvsnInstGroupCd": "0054002",
+     "plcyPvsnMthdCd": "0042013",
+     "plcyAprvSttsCd": "0044002",
+     "plcyNm": "청년인권영화제",
+     "plcyKywdNm": "청년참여/활동",
+     "plcyExplnCn": "청년의 삶을 주제로 한 영화 상영, 포럼·세미나 운영 등",
+     "lclsfNm": "금융･복지･문화",
+     "mclsfNm": "문화활동 및 생활지원",
+     "plcySprtCn": "청년의 삶을 주제로 한 영화 상영, 포럼·세미나 운영 등",
+     "sprvsnInstCd": "6540000",
+     "sprvsnInstCdNm": "전북특별자치도",
+     "sprvsnInstPicNm": "전보현",
+     "operInstCd": "       ",
+     "operInstCdNm": "",
+     "operInstPicNm": "",
+     "sprtSclLmtYn": "Y",
+     "aplyPrdSeCd": "0057003",
+     "bizPrdSeCd": "0056002",
+     "bizPrdBgngYmd": "        ",
+     "bizPrdEndYmd": "        ",
+     "bizPrdEtcCn": "1년",
+     "plcyAplyMthdCn": "",
+     "srngMthdCn": "",
+     "aplyUrlAddr": "",
+     "sbmsnDcmntCn": "",
+     "etcMttrCn": "",
+     "refUrlAddr1": "https://www.jeonbuk.go.kr/",
+     "refUrlAddr2": "https://www.youthhrff.org/",
+     "sprtSclCnt": "0",
+     "sprtArvlSeqYn": "N",
+     "sprtTrgtMinAge": "18",
+     "sprtTrgtMaxAge": "39",
+     "sprtTrgtAgeLmtYn": "N",
+     "mrgSttsCd": "0055003",
+     "earnCndSeCd": "0043001",
+     "earnMinAmt": "0",
+     "earnMaxAmt": "0",
+     "earnEtcCn": "",
+     "addAplyQlfcCndCn": "",
+     "ptcpPrpTrgtCn": "",
+     "inqCnt": "3",
+     "rgtrInstCd": "6540000",
+     "rgtrInstCdNm": "전북특별자치도",
+     "rgtrUpInstCd": "0000000",
+     "rgtrUpInstCdNm": "전북특별자치도",
+     "rgtrHghrkInstCd": "6540000",
+     "rgtrHghrkInstCdNm": "전북특별자치도",
+     "zipCd": "52111,52113,52130,52140,52180,52190,52210,52710,52720,52730,52740,52750,52770,52790,52800",
+     "plcyMajorCd": "0011009",
+     "jobCd": "0013010",
+     "schoolCd": "0049010",
+     "aplyYmd": "",
+     "frstRegDt": "2026-12-31 10:35:13",
+     "lastMdfcnDt": "2027-01-01 00:00:00",
+     "sbizCd": "0014010"
+    },
+    {
+     "plcyNo": "20261231005400215215",
+     "bscPlanCycl": "2",
+     "bscPlanPlcyWayNo": "004",
+     "bscPlanFcsAsmtNo": "014",
+     "bscPlanAsmtNo": "053",
+     "pvsnInstGroupCd": "0054002",
+     "plcyPvsnMthdCd": "0042013",
+     "plcyAprvSttsCd": "0044002",
+     "plcyNm": "농생명기반 청년예술인 활동지원",
+     "plcyKywdNm": "청년참여/활동",
+     "plcyExplnCn": "농생명기반 청년예술인 활동 지원",
+     "lclsfNm": "금융･복지･문화",
+     "mclsfNm": "문화활동 및 생활지원",
+     "plcySprtCn": "농촌과 청년 예술인을 연계한 농가 레지던시, 굿즈개발, 박람회 등 운영",
+     "sprvsnInstCd": "6540000",
+     "sprvsnInstCdNm": "전북특별자치도",
+     "sprvsnInstPicNm": "전보현",
+     "operInstCd": "       ",
+     "operInstCdNm": "",
+     "operInstPicNm": "",
+     "sprtSclLmtYn": "N",
+     "aplyPrdSeCd": "0057001",
+     "bizPrdSeCd": "0056002",
+     "bizPrdBgngYmd": "        ",
+     "bizPrdEndYmd": "        ",
+     "bizPrdEtcCn": "1년",
+     "plcyAplyMthdCn": "",
+     "srngMthdCn": "",
+     "aplyUrlAddr": "",
+     "sbmsnDcmntCn": "",
+     "etcMttrCn": "",
+     "refUrlAddr1": "https://www.jeonbuk.go.kr/index.jeonbuk",
+     "refUrlAddr2": "https://youthforest.iksan.go.kr/board/view.iksan?boardId=BBS_0000015&menuCd=DOM_000000105002001000&paging=ok&startPage=6&dataSid=46498",
+     "sprtSclCnt": "0",
+     "sprtArvlSeqYn": "N",
+     "sprtTrgtMinAge": "18",
+     "sprtTrgtMaxAge": "39",
+     "sprtTrgtAgeLmtYn": "N",
+     "mrgSttsCd": "0055003",
+     "earnCndSeCd": "0043001",
+     "earnMinAmt": "0",
+     "earnMaxAmt": "0",
+     "earnEtcCn": "",
+     "addAplyQlfcCndCn": "",
+     "ptcpPrpTrgtCn": "",
+     "inqCnt": "2",
+     "rgtrInstCd": "6540000",
+     "rgtrInstCdNm": "전북특별자치도",
+     "rgtrUpInstCd": "0000000",
+     "rgtrUpInstCdNm": "전북특별자치도",
+     "rgtrHghrkInstCd": "6540000",
+     "rgtrHghrkInstCdNm": "전북특별자치도",
+     "zipCd": "52111,52113,52130,52140,52180,52190,52210,52710,52720,52730,52740,52750,52770,52790,52800",
+     "plcyMajorCd": "0011009",
+     "jobCd": "0013010",
+     "schoolCd": "0049010",
+     "aplyYmd": "20260305 ~ 20260331",
+     "frstRegDt": "2026-12-31 10:32:29",
+     "lastMdfcnDt": "2026-12-31 15:10:06",
+     "sbizCd": "0014010"
+    }
+   ],
+   "missing": {
+    "no_id": 0,
+    "no_zipCd": 0
+   }
   }
  },
- "updated_at": "2026-12-31T10:28+09:00",
+ "updated_at": "2027-01-01T10:47+09:00",
  "status": {
   "보조금24": "ok",
-  "온통청년": "실패: HTTP 403: {\"errorCode\":\"e001\",\"errorMsg\":\"invalid api key.\"}"
+  "온통청년": "ok"
  },
  "schedule": {
-  "always": 1226,
-  "deadline": 505,
+  "always": 1121,
+  "deadline": 351,
   "yearly_window": 138
  }
 }

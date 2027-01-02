@@ -311,10 +311,10 @@
     }
    ],
    "counts": {
-    "raw": 10857,
-    "conditions": 10857,
+    "raw": 10865,
+    "conditions": 10865,
     "used": 2031,
-    "region": 8544,
+    "region": 8552,
     "age": 282
    },
    "fields": [
@@ -1078,7 +1078,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "3",
+     "inqCnt": "5",
      "rgtrInstCd": "6540000",
      "rgtrInstCdNm": "전북특별자치도",
      "rgtrUpInstCd": "0000000",
@@ -1140,7 +1140,7 @@
      "earnEtcCn": "",
      "addAplyQlfcCndCn": "",
      "ptcpPrpTrgtCn": "",
-     "inqCnt": "2",
+     "inqCnt": "3",
      "rgtrInstCd": "6540000",
      "rgtrInstCdNm": "전북특별자치도",
      "rgtrUpInstCd": "0000000",
@@ -1163,7 +1163,7 @@
    }
   }
  },
- "updated_at": "2027-01-01T10:47+09:00",
+ "updated_at": "2027-01-02T10:48+09:00",
  "status": {
   "보조금24": "ok",
   "온통청년": "ok"
